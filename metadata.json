@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Ops",
+  "description": "AI-powered centralized business operations, scheduling, CRM, billing, and financial intelligence platform for small and medium businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
